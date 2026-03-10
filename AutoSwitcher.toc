@@ -1,0 +1,18 @@
+## Title: AutoSwitcher
+## Version: 1.0.0
+## Author: Alzar
+## Category: Utilities
+## Interface: 120001
+## X-Interface: 120001
+## Notes: Automatically switches Blizzard Edit Mode layouts by content type
+## SavedVariablesPerCharacter: AutoSwitcherDB
+## IconTexture: Interface\AddOns\BigWigs\Media\Icons\inv12_ability_druid_totaleclipse.tga
+
+AutoSwitcher.lua
+Core\Locales.lua
+locales\enUS.lua
+Core\Core.lua
+Core\Context.lua
+Core\Layouts.lua
+Core\Options.lua
+Core\Slash.lua
