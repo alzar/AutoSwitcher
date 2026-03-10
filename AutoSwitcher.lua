@@ -6,9 +6,17 @@ _G.AutoSwitcher = AutoSwitcher
 NS.L = NS.L or {}
 local L = NS.L
 
+local function GetAddonVersion()
+    if C_AddOns and type(C_AddOns.GetAddOnMetadata) == "function" then
+        return C_AddOns.GetAddOnMetadata(ADDON_NAME, "Version")
+    end
+
+    return nil
+end
+
 AutoSwitcher.NAME = ADDON_NAME
 AutoSwitcher.DISPLAY_NAME = ADDON_NAME
-AutoSwitcher.VERSION = "0.2.0"
+AutoSwitcher.VERSION = GetAddonVersion() or "0.0.0"
 AutoSwitcher.DEFAULT_LAYOUT_OFFSET = 2 -- Blizzard's built-in defaults are not returned by GetLayouts().
 AutoSwitcher.MODES = {
     SPEC_UNAWARE = "spec_unaware",
