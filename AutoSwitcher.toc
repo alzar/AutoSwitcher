@@ -2,8 +2,8 @@
 ## Version: 1.0.2
 ## Author: Alzar
 ## Category: Utilities
-## Interface: 120100
-## X-Interface: 120100
+## Interface: 120107
+## X-Interface: 120107
 ## Notes: Automatically switches Blizzard Edit Mode layouts by content type
 ## SavedVariablesPerCharacter: AutoSwitcherDB
 ## IconTexture: Interface\ICONS\inv12_ability_druid_totaleclipse.tga
